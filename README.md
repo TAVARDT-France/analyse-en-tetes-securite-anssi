@@ -6,7 +6,7 @@
 
 # Auditeur d’En-têtes HTTP & ANSSI RGS & RGPD Art. 32
 
-[![CI](https://github.com/TAVARDT-France/http-security-scanner-fr/actions/workflows/ci.yml/badge.svg)](https://github.com/TAVARDT-France/http-security-scanner-fr/actions/workflows/ci.yml)
+[![CI](https://github.com/TAVARDT-France/analyse-en-tetes-securite-anssi/actions/workflows/ci.yml/badge.svg)](https://github.com/TAVARDT-France/analyse-en-tetes-securite-anssi/actions/workflows/ci.yml)
 [![TAVARDT Diagnostic Web](https://img.shields.io/badge/TAVARDT-Diagnostic%20Web-1e00ff.svg)](https://tools.tavardt.com/fr/analyse-en-tetes-securite/)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -56,7 +56,7 @@ jobs:
   http-security:
     runs-on: ubuntu-latest
     steps:
-      - uses: TAVARDT-France/http-security-scanner-fr@v1
+      - uses: TAVARDT-France/analyse-en-tetes-securite-anssi@v1
         with:
           target: https://ag.tavardt.com/fr/
           strict: "true"
