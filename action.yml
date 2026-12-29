@@ -1,5 +1,5 @@
-name: "TAVARDT: HTTP Security & ANSSI RGS & RGPD Art. 32 Auditor"
-description: "Audite les en-têtes HTTP selon le RGS de l’ANSSI et le RGPD Art. 32."
+name: "TAVARDT: Auditeur En-têtes HTTP, ANSSI RGS & RGPD Art. 32"
+description: "Contrôle les en-têtes HTTP, HSTS, CSP et bannières serveur selon le RGS de l'ANSSI et le RGPD."
 author: "TAVARDT"
 branding:
   icon: "shield"
