@@ -30,15 +30,15 @@ Référentiel Général de Sécurité (RGS / ANSSI) et Article 32 du RGPD pour l
 ## 2. Démarrage Rapide (CLI Sans Dépendance)
 
 ```bash
-python scanner.py https://ag.tavardt.com/fr/
-python scanner.py https://ag.tavardt.com/fr/ --markdown --strict
+python scanner.py https://votre-site.fr
+python scanner.py https://votre-site.fr --markdown --strict
 ```
 
 ```text
 ==============================================================
   TAVARDT : Auditeur HTTP Sécurité & ANSSI RGS & RGPD Art. 32
 ==============================================================
-  Cible: https://ag.tavardt.com/fr/
+  Cible: https://votre-site.fr
   Score:  [####################] 100/100 (Note A+)
   Statut: CONFORME (>= 80)
 ==============================================================
@@ -58,7 +58,7 @@ jobs:
     steps:
       - uses: TAVARDT-France/analyse-en-tetes-securite-anssi@v1
         with:
-          target: https://ag.tavardt.com/fr/
+          target: https://votre-site.fr
           strict: "true"
           format: "markdown"
 ```
@@ -100,7 +100,7 @@ Activez `strict: "true"` sur la GitHub Action afin d’échouer automatiquement 
 ## Liens Utiles
 
 * **Analyseur Web Gratuit:** https://tools.tavardt.com/fr/analyse-en-tetes-securite/
-* **Portail Entreprise:** https://ag.tavardt.com/fr/
+* **Portail Entreprise:** https://votre-site.fr
 * **Contact Technique:** https://ag.tavardt.com/fr/contact/
 
 ***
