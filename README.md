@@ -109,4 +109,4 @@ Activez `strict: "true"` sur la GitHub Action afin d’échouer automatiquement 
 
 Distribué sous licence MIT. Voir [LICENSE](LICENSE).
 
-© 2027 TAVARDT.
+© 2027 TAVARDT. Tous droits réservés.
